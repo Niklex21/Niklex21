@@ -3,13 +3,6 @@
   <img alt="San Francisco Bay with sailboats, the Golden Gate Bridge and a few hidden rubber ducks" src="./art/sunset.svg" width="100%">
 </picture>
 
-<details>
-<summary>I used to count visitors. Now you count ducks.</summary>
-
-**Three.** One on the left tower of the Golden Gate Bridge, one floating in the bay, and one on a rooftop. If you’re stuck on a bug, feel free to borrow one.
-
-</details>
-
 ## Hello-hello-hello! I’m Alex 👋
 
 I live in San Francisco and take way too many screenshots.
