@@ -1,16 +1,25 @@
-# 👋 Hello-hello-hello!
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./art/midnight.svg">
+  <img alt="San Francisco Bay with sailboats, the Golden Gate Bridge and a few hidden rubber ducks" src="./art/sunset.svg" width="100%">
+</picture>
 
-- I am studying Computer Science and Business at Northeastern University, focusing on the intersection of AI & social innovations.
+<details>
+<summary>I used to count visitors. Now you count ducks.</summary>
 
-- I have 4+ years of experience building web applications for companies such as BurnCam (medical tech) and @DipJar (non-profit tech), and I am an award-winning startup founder (with 5+ awards at a variety of international competitions). 
+**Three.** One on the left tower of the Golden Gate Bridge, one floating in the bay, and one on a rooftop. If you’re stuck on a bug, feel free to borrow one.
 
-- I am currently using my skills at https://shop4ua.com/ -- a startup I co-founded to raise awareness for Ukraine-supporting businesses -- and another creator-space stealth startup (more to come soon).
+</details>
 
-- My personal interests include mountain biking, cooking, and travel photography. Hit me up if you want to talk about social entrepreneurship, startups, edtech, or cool software.
-- Hit me up at https://linkedin.com/alex-nikanov, or mailto:alekseynikanov.21@gmail.com.
+## Hello-hello-hello! I’m Alex 👋
 
-Cheers 😊
+I live in San Francisco and take way too many screenshots.
 
-# Visitor count
+So I built [**Still**](https://github.com/Niklex21/still), a free, open-source screenshot app for Mac. Take three screenshots in a row, drag the first into a chat, then find the other two a week later by searching for a word you remember seeing. Everything stays on your Mac.
 
-![Visitor Count](https://profile-counter.glitch.me/Niklex21/count.svg)
+**Other rabbit holes**
+
+- [Giving my mechanical keyboard a Globe key](https://gist.github.com/Niklex21/3bb10c0cfc6e549284b9bb79ac415b6f) with QMK and a little macOS trick.
+- [Sorting my liked songs into Spotify playlists](https://github.com/Niklex21/spotify_playlist_maker) without moving them one at a time.
+- [Teaching a Telegram bot to host Mafia](https://github.com/Niklex21/MafiaBot) so everyone in the group chat gets to play.
+
+Away from the keyboard, I’m into mountain biking, cooking, and travel photography. [Say hi](https://www.linkedin.com/in/alex-nikanov/) if you have a favorite trail, recipe, or tiny Mac app.
